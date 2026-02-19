@@ -1,1 +1,1 @@
-# Kanyali-Portfolio-2026
+# Kanyali
